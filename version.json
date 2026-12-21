@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.4.5",
-  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.5.apk",
-  "notes": "Clean channel logos in Search. Azzy finds more kids titles. Genre bar: Action, Comedy, Drama, Thriller, Animation, Any."
+  "versionCode": 17,
+  "versionName": "0.4.8",
+  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.8.apk",
+  "notes": "Genres on top in Movies and Series, categories below. Logo without the ring. Softer sounds. Streaming finds services tagged in titles."
 }
