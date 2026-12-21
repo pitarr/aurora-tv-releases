@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.4.8",
-  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.8.apk",
-  "notes": "Genres on top in Movies and Series, categories below. Logo without the ring. Softer sounds. Streaming finds services tagged in titles."
+  "versionCode": 18,
+  "versionName": "0.4.9",
+  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.9.apk",
+  "notes": "Movie genres fill in by themselves in the background (Action, Comedy, Crime, Drama, Sci-Fi, Family)."
 }
