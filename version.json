@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.4.3",
-  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.3.apk",
-  "notes": "Arabic and multi-sub titles hidden in Movies and Series. New Streaming and Azzy (kids) pages. Genre bar. Gemini logo everywhere."
+  "versionCode": 13,
+  "versionName": "0.4.4",
+  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.4.apk",
+  "notes": "Seven new 4K aurora pictures on the loading screen, a different one each time you open the app."
 }
