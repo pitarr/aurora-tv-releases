@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.4.4",
-  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.4.apk",
-  "notes": "Seven new 4K aurora pictures on the loading screen, a different one each time you open the app."
+  "versionCode": 14,
+  "versionName": "0.4.5",
+  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.5.apk",
+  "notes": "Clean channel logos in Search. Azzy finds more kids titles. Genre bar: Action, Comedy, Drama, Thriller, Animation, Any."
 }
