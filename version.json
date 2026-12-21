@@ -1,1 +1,6 @@
-{"versionCode": 9, "versionName": "0.4.0", "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.0.apk", "notes": "New look: full-screen spotlight Home, smooth scrolling rows, aurora loading screen. Football and UFC sections removed."}
+{
+  "versionCode": 10,
+  "versionName": "0.4.1",
+  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.1.apk",
+  "notes": "New series on Home is English only. India and Polish rows swapped for Germany and Bosnia. New Recently watched row."
+}
