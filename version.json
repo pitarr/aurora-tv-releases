@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.4.1",
-  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.1.apk",
-  "notes": "New series on Home is English only. India and Polish rows swapped for Germany and Bosnia. New Recently watched row."
+  "versionCode": 11,
+  "versionName": "0.4.2",
+  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.2.apk",
+  "notes": "Bosnia and Recently watched rows always show. Navigation sounds. Azzy TV logo at the top. Movies and Series show English first, foreign hidden."
 }
