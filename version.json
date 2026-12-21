@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.4.2",
-  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.2.apk",
-  "notes": "Bosnia and Recently watched rows always show. Navigation sounds. Azzy TV logo at the top. Movies and Series show English first, foreign hidden."
+  "versionCode": 12,
+  "versionName": "0.4.3",
+  "url": "https://raw.githubusercontent.com/pitarr/aurora-tv-releases/main/aurora-0.4.3.apk",
+  "notes": "Arabic and multi-sub titles hidden in Movies and Series. New Streaming and Azzy (kids) pages. Genre bar. Gemini logo everywhere."
 }
